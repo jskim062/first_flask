@@ -22,7 +22,7 @@ This project is a simple API server example using Flask.
   
 2. Run the server:  
     ```  
-    python app.py  
+    python first_flask.py  
     ```  
   
 3. Example Requests  
